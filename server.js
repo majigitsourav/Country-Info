@@ -40,6 +40,7 @@ const server = http.createServer(async(req,res)=>{
     res.end();
 });
 
-server.listen(4000,()=>{
-    console.log("Server running at http:localhost:4000/api/country?name=india");
+const PORT = process.env.PORT || 4000;
+server.listen(PORT,()=>{
+    console.log("Server running at ON PORT ${PORT}");
 })
